@@ -1,125 +1,54 @@
-# Hi, I'm Richmond Addo 
+# Richmond Addo
 
-### Cybersecurity Student | Security Enthusiast | Software & Cloud Learner
+**BSc Cybersecurity Student | Network Security | Secure Software & Cloud Learning**
 
-I'm a **BSc Cybersecurity student at the University of Mines and Technology (UMaT), Ghana**, focused on building practical skills in cybersecurity, networking, software development, and cloud technologies.
+I am a Cybersecurity student at the University of Mines and Technology (UMaT), Ghana. I build practical experience through programming projects, infrastructure labs, and authorized cybersecurity exercises.
 
-I enjoy learning by building projects, performing security labs, and working with real-world technologies and tools.
+My current interests include network security, penetration testing in controlled environments, security automation, digital forensics, and industrial/OT network security.
 
----
+## Focus Areas
 
-##  Cybersecurity
+- Network reconnaissance and security fundamentals
+- Web application security testing in authorized labs
+- Linux and Windows infrastructure labs
+- Active Directory and identity fundamentals
+- Digital forensics and incident investigation exercises
+- Software development with Python, Flask, PHP, and MySQL
+- SDN, VLANs, and network segmentation labs
+- Cloud and infrastructure fundamentals
 
-- Web Application Security
-- Vulnerability Assessment
-- Network Reconnaissance
-- Ethical Hacking
-- Network Security
-- Linux & Kali Linux
-- OWASP Juice Shop
-- DVWA
-- Nmap
-- Virtualized Security Labs
-- Security Testing & Documentation
+## Technologies and Tools
 
----
+**Programming and web:** Python (fundamentals), Flask, PHP, HTML, CSS, JavaScript, Jinja2  
+**Data:** MySQL, SQL  
+**Security and networking:** Kali Linux, Nmap, Burp Suite, OWASP Juice Shop, Snort++, Wireshark, Autopsy  
+**Infrastructure and labs:** Linux, Windows Server, Active Directory, VirtualBox, Mininet, Open vSwitch, os-ken  
+**Cloud:** AWS fundamentals, Amazon RDS, Elastic Beanstalk
 
-##  Programming & Development
+## Featured Projects
 
-- Python
-- Flask
-- PHP
-- JavaScript
-- HTML
-- CSS
-- MySQL
-- Jinja2
-- Bash
+| Project | Summary |
+|---|---|
+| [FarmConnect](https://github.com/AddoRichmond-GH/FarmConnect) | Flask and MySQL agricultural marketplace with farmer, customer, and administrator workflows. |
+| [Addo Mart Database Management](https://github.com/AddoRichmond-GH/Database-Management) | Flask/MySQL supermarket management application with database-backed CRUD workflows. |
+| [DTEN Ethical Hacking Essentials](https://github.com/AddoRichmond-GH/DTEN-Ethical-Hacking-Essentials) | Internship exercises covering reconnaissance, web security testing, and CTF documentation. |
+| [Cybersecurity Labs](https://github.com/AddoRichmond-GH/Cybersecurity-Labs) | Practical cybersecurity learning notes and controlled lab exercises. |
+| [Python TCP Port Scanner](https://github.com/AddoRichmond-GH/Python-port-scanner) | A beginner Python TCP connect scanner for authorized lab targets. |
+| [Python Programming Exercises](https://github.com/AddoRichmond-GH/Python-project) | Early Python programming and control-flow practice. |
 
----
+## Additional Practical Learning
 
-##  Cloud & Infrastructure
+My ongoing coursework and personal labs include digital forensics with a fictional BankDesk application, SDN and VLAN security, Active Directory, Snort++ intrusion detection, and Linux penetration-testing exercises. These are presented as lab work and are not all standalone production projects.
 
-- Amazon Web Services (AWS)
-- AWS RDS
-- AWS Elastic Beanstalk
-- Linux
-- VirtualBox
-- Networking Fundamentals
-- Database Management
-- Cloud Security
+I am also developing my understanding of MCP-based cybersecurity automation through **RedSentry AI**, an exploratory learning project. It is a work in progress, not a completed product.
 
----
+## Current Learning Direction
 
-##  Featured Projects
+I am strengthening my foundations in Python, networking, Linux, security testing, and infrastructure security, with a long-term career interest in **Industrial Network Security and OT Cybersecurity**.
 
-###  FarmConnect
-A web-based farmer-to-customer marketplace built with Flask and MySQL.
+## Approach
 
-**Technologies:**
-`Python` `Flask` `MySQL` `Jinja2` `HTML` `CSS` `JavaScript` `AWS`
+I value practical learning, clear technical documentation, responsible testing, and honest reporting of project status and limitations.
 
----
-
-###  Web Security Labs
-Hands-on security testing using vulnerable applications and security tools.
-
-**Technologies & Tools:**
-`Kali Linux` `Nmap` `OWASP Juice Shop` `DVWA` `VirtualBox`
-
----
-
-###  DTEN Cybersecurity Internship
-Practical cybersecurity tasks involving reconnaissance, vulnerability assessment, web application security testing, exploitation in controlled lab environments, and technical documentation.
-
----
-
-###  Database & Management Systems
-Academic software projects involving database design, CRUD operations, authentication, and application development.
-
-**Technologies:**
-`Python` `Flask` `PHP` `MySQL`
-
----
-
-##  Currently Learning
-
-- Cybersecurity Operations
-- Web Application Security
-- Network Security
-- Penetration Testing
-- Cloud Security
-- Python for Cybersecurity
-- Linux Administration
-- Networking
-- Security Automation
-
----
-
-##  Education
-
-**University of Mines and Technology (UMaT)**  
-BSc Cybersecurity  
-Ghana 🇬🇭
-
----
-
-##  Career Goal
-
-I'm working toward becoming a cybersecurity professional with strong practical experience in:
-
-**Cybersecurity → Security Operations → Penetration Testing → Cloud Security**
-
-I also aim to build and contribute to security-focused projects that solve real-world problems.
-
----
-
-##  Let's Connect
-
-I'm open to connecting with other students, cybersecurity professionals, developers, and technology enthusiasts.
-
- Ghana 🇬🇭
-
----
-
- *I believe the best way to learn technology is to build, break, document, and improve.*
+- GitHub: [AddoRichmond-GH](https://github.com/AddoRichmond-GH)
+- Location: Ghana
